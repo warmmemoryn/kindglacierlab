@@ -36,20 +36,34 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
 extern "C" int amber_cove();
-extern "C" void lucid_canyon();
-extern "C" void vivid_meadow();
-extern "C" void silver_maple();
-extern "C" void calm_lantern();
+extern "C" void bright_meadow();
+extern "C" void mellow_cove();
+extern "C" void cedar_thicket();
 
 int main() {
     count_vowels();
     binomial_small();
     square_value();
     fibonacci_sum();
-    lucid_canyon();
-    vivid_meadow();
-    silver_maple();
-    calm_lantern();
+    sum_range();
+    alternate_sum();
+    bright_meadow();
+    mellow_cove();
+    cedar_thicket();
     return amber_cove();
 }
